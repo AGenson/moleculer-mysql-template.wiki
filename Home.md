@@ -1,4 +1,4 @@
-[Moleculer logo](http://moleculer.services/images/banner.png)
+![Moleculer logo](http://moleculer.services/images/banner.png)
 
 # moleculer-mysql-template
 
