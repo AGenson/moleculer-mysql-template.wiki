@@ -10,11 +10,11 @@ Find all entities by query, and filter the fileds of results
 | `search` | `Object` | -            |                                                 |
 
 ### `search` field details:
-| Sub-Property | Type             | Default | Description                                    |
-| :----------: | :--------------: | :-----: | ---------------------------------------------- |
-| `query`      | `Object`         | -       | ex:  `{username: "username", age: { $lt: 5 }}` |
-| `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                       |
-| `limit`      | `Number`         | -       | ex: `10`                                       |
+| Sub-Property | Type             | Default | Description                                      |
+| :----------: | :--------------: | :-----: | ------------------------------------------------ |
+| `query`      | `Object`         | -       | ex:  `{ username: "username", age: { $lt: 5 } }` |
+| `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                         |
+| `limit`      | `Number`         | -       | ex: `10`                                         |
 
 ---
 
