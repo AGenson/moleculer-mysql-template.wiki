@@ -22,3 +22,12 @@ For now the actions are very limited, but when understanding the adapter, you ca
 - Fields filtering
 - Multi-table management (one service can do operations on several tables of the database)
 - Formatting answers from requests ( Responses / Errors )
+
+# Install
+``` bash
+# Clone repository
+git clone https://github.com/AGenson/moleculer-mysql-template
+
+# Install dependencies
+npm install
+```
