@@ -4,11 +4,11 @@ Update the entity with the given id
 ---
 
 ### Parameters
-| Property | Type     | Default      | Description                                                  |
-| :------: | :------: | :----------: | ------------------------------------------------------------ |
-| `ctx`    | `Object` | **required** | Will serve to call a service action: `ctx.call`              |
-| `id`     | `any`    | **required** | The field `id` of the entity to update                       |
-| `update` | `Object` | **required** | Fields to update --> ex: [{ username: "user", age: 5 }, ...] |
+| Property | Type     | Default      | Description                                           |
+| :------: | :------: | :----------: | ----------------------------------------------------- |
+| `ctx`    | `Object` | **required** | Will serve to call a service action: `ctx.call`       |
+| `id`     | `any`    | **required** | The field `id` of the entity to update                |
+| `update` | `Object` | **required** | Fields to update --> ex: { username: "user", age: 5 } |
 
 ---
 
