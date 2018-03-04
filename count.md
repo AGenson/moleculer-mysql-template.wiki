@@ -1,5 +1,5 @@
 # count
-Count the entities found corresponding to the given querry
+Count the entities found corresponding to the given query
 
 ---
 
