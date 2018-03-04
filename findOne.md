@@ -1,17 +1,21 @@
 # findOne
 Find only one entity by query, and filter the fileds of the result
 
+---
+
 ### Parameters
-| Property | Type | Default | Description |
-| -------- | ---- | ------- | ----------- |
-| `ctx` | `Object` | **required** | Will serve to call a service action: `ctx.call` |
-| `search` | `Object` | - | Default filter for search (columns of the table) |
+| Property | Type     | Default      | Description                                     |
+| :------: | :------: | :----------: | ----------------------------------------------- |
+| `ctx`    | `Object` | **required** | Will serve to call a service action: `ctx.call` |
+| `search` | `Object` | -            |                                                 |
 
 ### `search` field details:
-| Sub-Property | Type | Default | Description |
-| -------- | ---- | ------- | ----------- |
-| `query` | `Object` | - | ex:  `{ username: "username", age: { $lt: 5 } }` |
-| `filter` | `Array.<String>` | - | ex: `["id", "username"]` |
+| Sub-Property | Type             | Default | Description                                      |
+| :----------: | :--------------: | :-----: | ------------------------------------------------ |
+| `query`      | `Object`         | -       | ex:  `{ username: "username", age: { $lt: 5 } }` |
+| `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                         |
+
+---
 
 ### Return
 **Type:** `Promise`
