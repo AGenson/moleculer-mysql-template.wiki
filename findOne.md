@@ -20,7 +20,7 @@ Find only one entity by query, and filter the fileds of the result
 ### Return
 **Type:** `Promise`
 
-If entities were found :
+If an entity was found :
 ```js
 // res = entity found
 Promise.resolve({
