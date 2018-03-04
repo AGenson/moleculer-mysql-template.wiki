@@ -1,5 +1,5 @@
 # find
-Find all entities by query, and filter the fileds of results
+Find all entities by query, and filter the fields of results
 
 ---
 
