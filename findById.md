@@ -1,17 +1,21 @@
 # findById
 Find the entity with the given id, and filter the fileds of the result
 
+---
+
 ### Parameters
 | Property | Type     | Default      | Description                                     |
 | :------: | :------: | :----------: | ----------------------------------------------- |
 | `ctx`    | `Object` | **required** | Will serve to call a service action: `ctx.call` |
-| `search` | `Object` | -            |                                                 |
+| `search` | `Object` | **required** |                                                 |
 
 ### `search` field details:
 | Sub-Property | Type             | Default      | Description               |
 | :----------: | :--------------: | :----------: | ------------------------- |
 | `id`         | `any`            | **required** | ex:  `{ id: "G-123456" }` |
 | `filter`     | `Array.<String>` | -            | ex: `["id", "username"]`  |
+
+---
 
 ### Return
 **Type:** `Promise`
