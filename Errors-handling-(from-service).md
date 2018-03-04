@@ -2,7 +2,7 @@
 
 The adapter will manage the format of the response, as described in [functions](https://github.com/AGenson/moleculer-mysql-template/wiki/Functions) or [errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling).
 
-But you do not especially went your client to see all those formatted responses. So here is an implementation of what could be a modulable solution.
+But you do not especially want your client to see all those formatted responses. So here is an implementation of what could be a modulable solution.
 
 ---
 
