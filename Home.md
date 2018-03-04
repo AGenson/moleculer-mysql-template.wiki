@@ -1,3 +1,5 @@
+[Moleculer logo](http://moleculer.services/images/banner.png)
+
 # moleculer-mysql-template
 
 Moleculer template for creating a web api, with a remote MySQL database.
