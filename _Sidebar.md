@@ -1,4 +1,3 @@
-![header](https://cdn.pixabay.com/photo/2016/04/20/07/16/logo-1340516_960_720.png)
 * [Home](https://github.com/AGenson/moleculer-mysql-template/wiki)
 * [Usage](https://github.com/AGenson/moleculer-mysql-template/wiki/Usage)
 * [Actions](https://github.com/AGenson/moleculer-mysql-template/wiki/Actions)
