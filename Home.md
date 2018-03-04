@@ -17,12 +17,16 @@ For now the actions are very limited, but when understanding the adapter, you ca
 - Create your own services (just be sure to keep the configuration described in [Usage](https://github.com/AGenson/moleculer-mysql-template#give-service-access-to-database))
 - Change API routes to your own purpose
 
+---
+
 # Features
 - Remote MySQL connection
 - Simple CRUD actions
 - Fields filtering
 - Multi-table management (one service can do operations on several tables of the database)
 - Formatting answers from requests ( Responses / Errors )
+
+---
 
 # Install
 ``` bash
