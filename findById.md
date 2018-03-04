@@ -20,7 +20,7 @@ Find the entity with the given id, and filter the fileds of the result
 ### Return
 **Type:** `Promise`
 
-If entities were found :
+If the entity was found :
 ```js
 // res = entity found
 Promise.resolve({
