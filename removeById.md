@@ -23,7 +23,7 @@ Promise.resolve({
 	data: id
 });
 ```
-Else (an error occured) :
+Else (entity not found / an error occured) :
 ```js
 Promise.reject({ ... });
 ```
