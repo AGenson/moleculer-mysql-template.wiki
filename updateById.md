@@ -28,4 +28,4 @@ Else (entity not found / an error occured) :
 ```js
 Promise.reject({ ... });
 ```
-*cf - details about errors*
+*cf - details about [errors](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors)*
