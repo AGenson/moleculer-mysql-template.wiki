@@ -18,5 +18,5 @@ For now the actions are very limited, but when understanding the adapter, you ca
 
 **It is more an example of usage than a template, but you can :**
 - Change as you want the tables' model
-- Create your own services (just be sure to keep the configuration described in [Usage](https://github.com/AGenson/moleculer-mysql-template/wiki/Usage))
+- Create your own services (just be sure to keep the configuration described in [Usage](https://github.com/AGenson/moleculer-mysql-template/wiki/Usage#give-service-access-to-database))
 - Change API routes to your own purpose
