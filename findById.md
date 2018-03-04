@@ -1,5 +1,5 @@
 # findById
-Find the entity with the given id, and filter the fileds of the result
+Find the entity with the given id, and filter the fields of the result
 
 ---
 
