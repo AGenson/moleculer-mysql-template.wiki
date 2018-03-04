@@ -27,11 +27,11 @@ Promise.resolve({
 	name: "Operation Successful",
 	message: `Search Complete: ${res.length} element(s) found`,
 	data: res
-})
+});
 ```
 Else (nothing found / an error occured) :
 ```js
 // res = list of entities found
-Promise.reject({ ... })
+Promise.reject({ ... });
 ```
 *cf - details about errors*
