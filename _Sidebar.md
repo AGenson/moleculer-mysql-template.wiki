@@ -18,3 +18,4 @@
     * [removeMany](https://github.com/AGenson/moleculer-mysql-template/wiki/removeMany)
     * [removeAll](https://github.com/AGenson/moleculer-mysql-template/wiki/removeAll)
 * [Errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling)
+* [Errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling-(from-service-side))
