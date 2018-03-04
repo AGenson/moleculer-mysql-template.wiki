@@ -24,7 +24,7 @@ Promise.resolve({
 	data: res
 });
 ```
-Else (an error occured) :
+Else (no entity found / an error occured) :
 ```js
 Promise.reject({ ... });
 ```
