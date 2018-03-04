@@ -1,5 +1,5 @@
 # findOne
-Find only one entity by query, and filter the fileds of the result
+Find only one entity by query, and filter the fields of the result
 
 ---
 
