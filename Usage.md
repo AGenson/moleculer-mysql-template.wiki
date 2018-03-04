@@ -1,6 +1,7 @@
 # Usage
 
-## Configure database informations: ./src/fixtures/database_template/
+## Configure database informations:
+All the following configuration will be in this folder : ./src/fixtures/database_template/
 ### Database Connection:
 database.config.js
 ```js
