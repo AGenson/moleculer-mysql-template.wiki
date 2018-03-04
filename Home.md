@@ -9,6 +9,7 @@ Moleculer template for creating a web api, with a remote MySQL database.
 **This adapter overwrites the one from moleculer-db:**
 - So less functionalities
 - But some are added (like multi-table management per service).
+
 For now the actions are very limited, but when understanding the adapter, you can change it to add your own features.
 
 **It is more an example of usage than a template, but you can :**
