@@ -17,5 +17,6 @@
     * [removeById](https://github.com/AGenson/moleculer-mysql-template/wiki/removeById)
     * [removeMany](https://github.com/AGenson/moleculer-mysql-template/wiki/removeMany)
     * [removeAll](https://github.com/AGenson/moleculer-mysql-template/wiki/removeAll)
-* [Errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling)
-* [Errors handling (from service)](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling-(from-service))
+* [Errors](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors)
+  * [Errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling)
+  * [Errors handling (from service)](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling-(from-service))
