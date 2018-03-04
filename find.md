@@ -34,4 +34,4 @@ Else (nothing found / an error occured) :
 // res = list of entities found
 Promise.reject({ ... });
 ```
-*cf - details about errors*
+*cf - details about [errors](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors)*
