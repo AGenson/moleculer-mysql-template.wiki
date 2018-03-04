@@ -1,6 +1,8 @@
 # find
 Find all entities by query, and filter the fileds of results
 
+---
+
 ### Parameters
 | Property | Type     | Default      | Description                                     |
 | :------: | :------: | :----------: | ----------------------------------------------- |
@@ -13,6 +15,8 @@ Find all entities by query, and filter the fileds of results
 | `query`      | `Object`         | -       | ex:  `{ username: "username", age: { $lt: 5 } }` |
 | `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                         |
 | `limit`      | `Number`         | -       | ex: `10`                                         |
+
+---
 
 ### Return
 **Type:** `Promise`
