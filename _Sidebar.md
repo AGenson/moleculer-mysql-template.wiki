@@ -2,7 +2,6 @@
 * [Usage](https://github.com/AGenson/moleculer-mysql-template/wiki/Usage)
 * [Functions](https://github.com/AGenson/moleculer-mysql-template/wiki/Functions)
   * [constructor](https://github.com/AGenson/moleculer-mysql-template/wiki/constructor)
----
   * [find](https://github.com/AGenson/moleculer-mysql-template/wiki/find)
   * [findOne](https://github.com/AGenson/moleculer-mysql-template/wiki/findOne)
   * [findById](https://github.com/AGenson/moleculer-mysql-template/wiki/findById)
