@@ -17,3 +17,4 @@
     * [removeById](https://github.com/AGenson/moleculer-mysql-template/wiki/removeById)
     * [removeMany](https://github.com/AGenson/moleculer-mysql-template/wiki/removeMany)
     * [removeAll](https://github.com/AGenson/moleculer-mysql-template/wiki/removeAll)
+* [Errors handling](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling)
