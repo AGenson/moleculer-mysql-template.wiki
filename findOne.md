@@ -10,10 +10,10 @@ Find only one entity by query, and filter the fileds of the result
 | `search` | `Object` | -            |                                                 |
 
 ### `search` field details:
-| Sub-Property | Type             | Default | Description                                      |
-| :----------: | :--------------: | :-----: | ------------------------------------------------ |
-| `query`      | `Object`         | -       | ex:  `{ username: "username", age: { $lt: 5 } }` |
-| `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                         |
+| Sub-Property | Type             | Default | Description                                                       |
+| :----------: | :--------------: | :-----: | ----------------------------------------------------------------- |
+| `query`      | `Object`         | -       | Clause WHERE --> ex:  `{ username: "username", age: { $lt: 5 } }` |
+| `filter`     | `Array.<String>` | -       | ex: `["id", "username"]`                                          |
 
 ---
 
