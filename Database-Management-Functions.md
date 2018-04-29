@@ -1,4 +1,4 @@
-# Functions
+# Database Management Functions
 
 ## Constructor
 * [constructor](https://github.com/AGenson/moleculer-mysql-template/wiki/constructor)
