@@ -41,7 +41,6 @@ authorization: true,
 
 When requesting an **authorization** for one route, the service will automatically search for the **authorize** function. It is in this function that we will check the given token (if there is one) and check if the **role** correspond to the ones define for the route.
 
-
 | Property | Description                                       |
 | :------: | ------------------------------------------------- |
 | `ctx`    | Will serve to call a service action: ctx.call     |
