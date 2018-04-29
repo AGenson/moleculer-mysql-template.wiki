@@ -4,7 +4,7 @@
 
 Two tables have been added to the database: **Users** & **Tokens**.
 
-**Users** table is an example, it can be changed to add more information about users. Anyway, the fields **id**, **username**, **password** and **role** must **NOT** be removed.
+**Users** table is an example, it can be changed to add more information about users. Anyway, the fields **id**, **username**, **password** and **role** must :exclamation:**NOT**:exclamation: be removed.
 
 ### Users
 | Property   | Description                               |
@@ -67,20 +67,20 @@ Double check if the given token is valid (by a JWT function), and if it is store
 ---
 
 ### countSessions
-:heavy_exclamation_mark:**Need a user to be logged**:heavy_exclamation_mark:
+:exclamation:**Need a user to be logged**:exclamation:
 
 Counts the number of open sessions (tokens) the user has.
 
 ---
 
 ### closeAllSessions
-:heavy_exclamation_mark:**Need a user to be logged**:heavy_exclamation_mark:
+:exclamation:**Need a user to be logged**:exclamation:
 
 Close all the open sessions of the user, including the one he is using. Internally remove all the tokens linked to his account.
 
 ---
 
 ### logout
-:heavy_exclamation_mark:**Need a user to be logged**:heavy_exclamation_mark:
+:exclamation:**Need a user to be logged**:exclamation:
 
 Close the current session of the user, removing the current token from the database.
