@@ -57,4 +57,28 @@ Will change the user's information from his account. The parameters are to be ad
 ### changePassword
 :exclamation:**Need a user to be logged**:exclamation:
 
-W
+Ask the old password as a security before changing it. After changing the password and stocking it in the database, all sessions from the logged user will be closed. He will need to login.
+
+| Property      | Type     | Description               |
+| :-----------: | :------: | ------------------------- |
+| `oldPassword` | `String` | Old password of the user  |
+| `newPassword` | `String` | New password for the user |
+
+---
+
+### changeRole
+:exclamation:**Need a user to be logged :exclamation::exclamation: Need ADMIN priviledge**:exclamation:
+
+Will first verify if the user and role exist. Then, as a security, the function will forbid ADMIN priviledge removal if it is the last ADMIN. Only ADMIN can change roles.
+
+| Property   | Type     | Description           |
+| :--------: | :------: | --------------------- |
+| `username` | `String` | Username of the user  |
+| `role`     | `String` | New role for the user |
+
+---
+
+### remove
+:exclamation:**Need a user to be logged**:exclamation:
+
+A
