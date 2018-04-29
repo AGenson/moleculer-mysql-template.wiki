@@ -3,7 +3,7 @@
 * [Features](https://github.com/AGenson/moleculer-mysql-template/wiki/Features)
 * [Install](https://github.com/AGenson/moleculer-mysql-template/wiki/Install)
 * [Usage](https://github.com/AGenson/moleculer-mysql-template/wiki/Usage)
-* [Functions](https://github.com/AGenson/moleculer-mysql-template/wiki/Functions)
+* [Database Management Functions](https://github.com/AGenson/moleculer-mysql-template/wiki/Functions)
   * Constructor
     * [constructor](https://github.com/AGenson/moleculer-mysql-template/wiki/constructor)
   * Operations
