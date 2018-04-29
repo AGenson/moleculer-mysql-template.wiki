@@ -23,5 +23,5 @@
   * [Errors handling (from service)](https://github.com/AGenson/moleculer-mysql-template/wiki/Errors-handling-(from-service))
 * [Account Management]()
   * [API Gateway](https://github.com/AGenson/moleculer-mysql-template/wiki/API-Gateway)
-  * [Auth Service]()
+  * [Auth Service](https://github.com/AGenson/moleculer-mysql-template/wiki/Auth-Service)
   * [User Service]()
