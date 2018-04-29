@@ -38,4 +38,23 @@ Will search for and get information about a specific user. If the logged user se
 ---
 
 ### count
+Count the number of users in the database.
+
+---
+
+### changeInfo
+:exclamation:**Need a user to be logged**:exclamation:
+
+Will change the user's information from his account. The parameters are to be adapted depending to the user information fields. The **username** can also be changed here, but if so you need to manage UNIQUE property errors. **The password is not to be changed here.**
+
+| Property | Type     | Description          |
+| :------: | :------: | -------------------- |
+| `age`    | `Number` | Username of the user |
+| ...      | -        | To be adapted        |
+
+---
+
+### changePassword
+:exclamation:**Need a user to be logged**:exclamation:
+
 W
